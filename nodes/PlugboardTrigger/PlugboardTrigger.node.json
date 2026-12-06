@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-plugboard.plugboardTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Productivity"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://github.com/jdanna/Plugboard-n8n#credential" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://github.com/jdanna/Plugboard-n8n#plugboard-trigger" }
+		]
+	}
+}
